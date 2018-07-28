@@ -1,9 +1,9 @@
 ## List of translations
 
 * Unittest: kiểm định mức đơn vị
-* Imperative: #1
-* Declarative: #1
+* Imperative: https://github.com/dlang-tour/vietnamese/issues/1
+* Declarative: https://github.com/dlang-tour/vietnamese/issues/1
 * Static typing: xác định kiểu tĩnh
 * Object oriented: hướng đối tượng
-* Generic: tổng quát hóa
+* Generic: đa hình tham số
 * Contract(s): hợp đồng
